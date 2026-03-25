@@ -16,7 +16,11 @@
 
 </div>
 
-## 🌟 What's New in MC Edition
+> [!WARNING]
+> **May Some Features Will Not Work Because Msft Recently changed it's endpoints and updated auto acc login detection**
+
+
+## 🌟 What's in MC Edition
 
 ### 🎨 **Enhanced UI**
 - **Modern Boxed Design** - Beautiful cyan-bordered interface
